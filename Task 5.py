@@ -5,7 +5,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
 
-modelName = "avsolatorio/GIST-all-MiniLM-L6-v2"
+modelName = "sentence-transformers/all-MiniLM-L6-v2"
 model = SentenceTransformer(modelName)
 
 def create_faiss_index(chunks, model):
