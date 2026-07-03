@@ -7,7 +7,7 @@ def getCosineSimilarity(embeddings):
         scores = F.cosine_similarity(embeddings.unsqueeze(1), embeddings.unsqueeze(0), dim=-1)
         print(f"\nМатрица косинусного сходства (размер {scores.shape}):\n{scores.cpu().numpy()}")
 
-model = SentenceTransformer("avsolatorio/GIST-all-MiniLM-L6-v2")
+model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
 
 file_path = "text.txt"
 with open(file_path, "r", encoding="utf-8") as file:
